@@ -1,0 +1,78 @@
+{
+  "total_samples": 19165,
+  "splits": {
+    "train": 15306,
+    "validation": 1886,
+    "test": 1973
+  },
+  "entity_stats": {
+    "entity_token_counts": {
+      "TRAVEL_TYPE": 4940,
+      "ACTIVITY": 2903,
+      "BUDGET": 5540,
+      "LOCATION": 22356,
+      "DATE": 5808,
+      "DURATION": 7221,
+      "GROUP_SIZE": 3563
+    },
+    "entity_presence_counts": {
+      "ACTIVITY": 2488,
+      "BUDGET": 5490,
+      "TRAVEL_TYPE": 4874,
+      "DATE": 4555,
+      "DURATION": 7221,
+      "LOCATION": 15551,
+      "GROUP_SIZE": 3563
+    },
+    "entity_presence_pct": {
+      "LOCATION": 81.14,
+      "DATE": 23.77,
+      "DURATION": 37.68,
+      "BUDGET": 28.65,
+      "GROUP_SIZE": 18.59,
+      "TRAVEL_TYPE": 25.43,
+      "ACTIVITY": 12.98
+    }
+  },
+  "train_entity_stats": {
+    "entity_token_counts": {
+      "TRAVEL_TYPE": 3935,
+      "ACTIVITY": 2316,
+      "BUDGET": 4410,
+      "LOCATION": 17897,
+      "DATE": 4632,
+      "DURATION": 5765,
+      "GROUP_SIZE": 2839
+    },
+    "entity_presence_counts": {
+      "ACTIVITY": 1983,
+      "BUDGET": 4377,
+      "TRAVEL_TYPE": 3886,
+      "DATE": 3637,
+      "DURATION": 5765,
+      "LOCATION": 12426,
+      "GROUP_SIZE": 2839
+    },
+    "entity_presence_pct": {
+      "LOCATION": 81.18,
+      "DATE": 23.76,
+      "DURATION": 37.66,
+      "BUDGET": 28.6,
+      "GROUP_SIZE": 18.55,
+      "TRAVEL_TYPE": 25.39,
+      "ACTIVITY": 12.96
+    }
+  },
+  "token_length_stats": {
+    "min": 2,
+    "max": 46,
+    "mean": 9.81,
+    "median": 9,
+    "p5": 5,
+    "p95": 17
+  },
+  "all_entity_types_present": true,
+  "output_directory": "data/final_merged_dataset",
+  "label_map_path": "data/final_merged_dataset\\label_map.json",
+  "hf_dataset_path": "data/final_merged_dataset\\hf_dataset"
+}

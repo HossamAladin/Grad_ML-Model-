@@ -1,0 +1,13 @@
+              precision    recall  f1-score   support
+
+    ACTIVITY     0.9904    0.9904    0.9904       312
+      BUDGET     1.0000    1.0000    1.0000       585
+        DATE     0.9951    0.9967    0.9959       615
+    DURATION     0.9973    0.9987    0.9980       749
+  GROUP_SIZE     1.0000    1.0000    1.0000       377
+    LOCATION     0.9978    0.9991    0.9984      2255
+ TRAVEL_TYPE     0.9962    0.9981    0.9971       522
+
+   micro avg     0.9972    0.9983    0.9978      5415
+   macro avg     0.9967    0.9976    0.9971      5415
+weighted avg     0.9972    0.9983    0.9978      5415

@@ -1,0 +1,29 @@
+{
+  "base_model": "xlm-roberta-base",
+  "num_labels": 15,
+  "label_list": [
+    "O",
+    "B-LOCATION",
+    "I-LOCATION",
+    "B-DATE",
+    "I-DATE",
+    "B-DURATION",
+    "I-DURATION",
+    "B-BUDGET",
+    "I-BUDGET",
+    "B-GROUP_SIZE",
+    "I-GROUP_SIZE",
+    "B-TRAVEL_TYPE",
+    "I-TRAVEL_TYPE",
+    "B-ACTIVITY",
+    "I-ACTIVITY"
+  ],
+  "max_length": 128,
+  "total_params": 277464591,
+  "train_params": 277464591,
+  "dataset_sizes": {
+    "train": 15306,
+    "validation": 1886,
+    "test": 1973
+  }
+}

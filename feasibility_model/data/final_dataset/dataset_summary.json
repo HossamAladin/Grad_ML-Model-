@@ -1,0 +1,58 @@
+{
+  "n_samples": 6000,
+  "flag_counts": {
+    "feasible": 2935,
+    "partial": 1968,
+    "infeasible": 1097
+  },
+  "flag_percent": {
+    "feasible": 48.92,
+    "partial": 32.8,
+    "infeasible": 18.28
+  },
+  "tag_counts": {
+    "missing_required_info": 617,
+    "missing_budget": 361,
+    "missing_duration": 770,
+    "budget_too_low": 557,
+    "duration_too_short": 433,
+    "group_too_large": 209,
+    "season_mismatch": 271,
+    "activity_mismatch": 250,
+    "date_out_of_range": 0,
+    "location_unknown": 167
+  },
+  "tag_percent": {
+    "missing_required_info": 10.28,
+    "missing_budget": 6.02,
+    "missing_duration": 12.83,
+    "budget_too_low": 9.28,
+    "duration_too_short": 7.22,
+    "group_too_large": 3.48,
+    "season_mismatch": 4.52,
+    "activity_mismatch": 4.17,
+    "date_out_of_range": 0.0,
+    "location_unknown": 2.78
+  },
+  "domain_counts": {
+    "adventure": 294,
+    "historical": 307,
+    "food": 334,
+    "beach": 315,
+    "photography": 339,
+    "wellness": 319,
+    "luxury": 324,
+    "nature": 310,
+    "hiking": 346,
+    "cruise": 301,
+    "backpacking": 345,
+    "nightlife": 329,
+    "family": 304,
+    "cultural": 315,
+    "budget": 326,
+    "shopping": 306,
+    "solo": 282,
+    "business": 282,
+    "honeymoon": 322
+  }
+}

@@ -1,0 +1,956 @@
+[
+  {
+    "sample_index": 428,
+    "tokens": [
+      "show",
+      "me",
+      "one",
+      "more",
+      "time",
+      "the",
+      "first",
+      "class",
+      "fares",
+      "from",
+      "baltimore",
+      "to",
+      "dallas"
+    ],
+    "true_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TRAVEL_TYPE",
+      "I-TRAVEL_TYPE",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "B-LOCATION"
+    ],
+    "pred_tags": [
+      "O",
+      "O",
+      "B-DURATION",
+      "I-DURATION",
+      "O",
+      "O",
+      "B-TRAVEL_TYPE",
+      "I-TRAVEL_TYPE",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "B-LOCATION"
+    ],
+    "mismatches": [
+      {
+        "position": 2,
+        "token": "one",
+        "true": "O",
+        "pred": "B-DURATION"
+      },
+      {
+        "position": 3,
+        "token": "more",
+        "true": "O",
+        "pred": "I-DURATION"
+      }
+    ],
+    "n_errors": 2
+  },
+  {
+    "sample_index": 321,
+    "tokens": [
+      "i",
+      "need",
+      "to",
+      "spend",
+      "much",
+      "of",
+      "a",
+      "day",
+      "on",
+      "the",
+      "ground",
+      "in",
+      "atlanta",
+      "find",
+      "me",
+      "an",
+      "early",
+      "flight",
+      "from",
+      "boston",
+      "and",
+      "the",
+      "lastest",
+      "possible",
+      "flight",
+      "back",
+      "from",
+      "atlanta"
+    ],
+    "true_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION"
+    ],
+    "pred_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DURATION",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION"
+    ],
+    "mismatches": [
+      {
+        "position": 6,
+        "token": "a",
+        "true": "O",
+        "pred": "B-DURATION"
+      }
+    ],
+    "n_errors": 1
+  },
+  {
+    "sample_index": 416,
+    "tokens": [
+      "what",
+      "is",
+      "the",
+      "first",
+      "class",
+      "round",
+      "trip",
+      "airfare",
+      "from",
+      "india",
+      "indianapolis",
+      "to",
+      "memphis"
+    ],
+    "true_tags": [
+      "O",
+      "O",
+      "O",
+      "B-TRAVEL_TYPE",
+      "I-TRAVEL_TYPE",
+      "B-TRAVEL_TYPE",
+      "I-TRAVEL_TYPE",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "B-LOCATION"
+    ],
+    "pred_tags": [
+      "O",
+      "O",
+      "O",
+      "B-TRAVEL_TYPE",
+      "I-TRAVEL_TYPE",
+      "B-TRAVEL_TYPE",
+      "I-TRAVEL_TYPE",
+      "O",
+      "O",
+      "B-LOCATION",
+      "B-LOCATION",
+      "O",
+      "B-LOCATION"
+    ],
+    "mismatches": [
+      {
+        "position": 9,
+        "token": "india",
+        "true": "O",
+        "pred": "B-LOCATION"
+      }
+    ],
+    "n_errors": 1
+  },
+  {
+    "sample_index": 431,
+    "tokens": [
+      "show",
+      "me",
+      "all",
+      "flights",
+      "from",
+      "denver",
+      "to",
+      "pittsburgh",
+      "which",
+      "serve",
+      "a",
+      "meal",
+      "for",
+      "the",
+      "day",
+      "after",
+      "tomorrow"
+    ],
+    "true_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "B-LOCATION",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE",
+      "I-DATE",
+      "I-DATE",
+      "I-DATE"
+    ],
+    "pred_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "B-LOCATION",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE",
+      "I-DATE",
+      "I-DATE",
+      "B-DATE"
+    ],
+    "mismatches": [
+      {
+        "position": 16,
+        "token": "tomorrow",
+        "true": "I-DATE",
+        "pred": "B-DATE"
+      }
+    ],
+    "n_errors": 1
+  },
+  {
+    "sample_index": 459,
+    "tokens": [
+      "are",
+      "there",
+      "any",
+      "limousines",
+      "or",
+      "taxi",
+      "services",
+      "available",
+      "at",
+      "the",
+      "boston",
+      "airport"
+    ],
+    "true_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION"
+    ],
+    "pred_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ACTIVITY",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION"
+    ],
+    "mismatches": [
+      {
+        "position": 5,
+        "token": "taxi",
+        "true": "O",
+        "pred": "B-ACTIVITY"
+      }
+    ],
+    "n_errors": 1
+  },
+  {
+    "sample_index": 530,
+    "tokens": [
+      "what",
+      "flights",
+      "do",
+      "you",
+      "have",
+      "from",
+      "newark",
+      "new",
+      "jersey",
+      "to",
+      "ontario",
+      "california",
+      "that",
+      "connect",
+      "in",
+      "phoenix"
+    ],
+    "true_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "B-LOCATION",
+      "I-LOCATION",
+      "O",
+      "B-LOCATION",
+      "B-LOCATION",
+      "O",
+      "B-DURATION",
+      "O",
+      "B-LOCATION"
+    ],
+    "pred_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "B-LOCATION",
+      "I-LOCATION",
+      "O",
+      "B-LOCATION",
+      "B-LOCATION",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION"
+    ],
+    "mismatches": [
+      {
+        "position": 13,
+        "token": "connect",
+        "true": "B-DURATION",
+        "pred": "O"
+      }
+    ],
+    "n_errors": 1
+  },
+  {
+    "sample_index": 690,
+    "tokens": [
+      "istanbul",
+      "food",
+      "tour",
+      "4",
+      "days"
+    ],
+    "true_tags": [
+      "B-LOCATION",
+      "B-ACTIVITY",
+      "I-ACTIVITY",
+      "B-DURATION",
+      "I-DURATION"
+    ],
+    "pred_tags": [
+      "B-LOCATION",
+      "B-ACTIVITY",
+      "O",
+      "B-DURATION",
+      "I-DURATION"
+    ],
+    "mismatches": [
+      {
+        "position": 2,
+        "token": "tour",
+        "true": "I-ACTIVITY",
+        "pred": "O"
+      }
+    ],
+    "n_errors": 1
+  },
+  {
+    "sample_index": 762,
+    "tokens": [
+      "luxury",
+      "feeling",
+      "on",
+      "medium",
+      "budget",
+      "in",
+      "the",
+      "maldives"
+    ],
+    "true_tags": [
+      "O",
+      "O",
+      "O",
+      "B-BUDGET",
+      "I-BUDGET",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION"
+    ],
+    "pred_tags": [
+      "B-TRAVEL_TYPE",
+      "O",
+      "O",
+      "B-BUDGET",
+      "I-BUDGET",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION"
+    ],
+    "mismatches": [
+      {
+        "position": 0,
+        "token": "luxury",
+        "true": "O",
+        "pred": "B-TRAVEL_TYPE"
+      }
+    ],
+    "n_errors": 1
+  },
+  {
+    "sample_index": 838,
+    "tokens": [
+      "list",
+      "airports",
+      "in",
+      "arizona",
+      "nevada",
+      "and",
+      "california",
+      "please"
+    ],
+    "true_tags": [
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION",
+      "O",
+      "B-LOCATION",
+      "O"
+    ],
+    "pred_tags": [
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "B-LOCATION",
+      "O",
+      "B-LOCATION",
+      "O"
+    ],
+    "mismatches": [
+      {
+        "position": 4,
+        "token": "nevada",
+        "true": "I-LOCATION",
+        "pred": "B-LOCATION"
+      }
+    ],
+    "n_errors": 1
+  },
+  {
+    "sample_index": 864,
+    "tokens": [
+      "what",
+      "are",
+      "all",
+      "of",
+      "the",
+      "flights",
+      "into",
+      "and",
+      "out",
+      "of",
+      "atlanta",
+      "'s",
+      "airport"
+    ],
+    "true_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION",
+      "O"
+    ],
+    "pred_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION",
+      "I-LOCATION"
+    ],
+    "mismatches": [
+      {
+        "position": 12,
+        "token": "airport",
+        "true": "O",
+        "pred": "I-LOCATION"
+      }
+    ],
+    "n_errors": 1
+  },
+  {
+    "sample_index": 902,
+    "tokens": [
+      "show",
+      "me",
+      "the",
+      "cost",
+      "of",
+      "a",
+      "first",
+      "class",
+      "ticket",
+      "from",
+      "detroit",
+      "to",
+      "las",
+      "vegas",
+      "and",
+      "back"
+    ],
+    "true_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TRAVEL_TYPE",
+      "I-TRAVEL_TYPE",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION",
+      "O",
+      "B-TRAVEL_TYPE"
+    ],
+    "pred_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TRAVEL_TYPE",
+      "I-TRAVEL_TYPE",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION",
+      "O",
+      "O"
+    ],
+    "mismatches": [
+      {
+        "position": 15,
+        "token": "back",
+        "true": "B-TRAVEL_TYPE",
+        "pred": "O"
+      }
+    ],
+    "n_errors": 1
+  },
+  {
+    "sample_index": 919,
+    "tokens": [
+      "on",
+      "usa",
+      "air",
+      "how",
+      "many",
+      "flights",
+      "leaving",
+      "oakland",
+      "on",
+      "july",
+      "twenty",
+      "seventh",
+      "to",
+      "boston",
+      "nonstop"
+    ],
+    "true_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "B-DATE",
+      "B-DATE",
+      "I-DATE",
+      "O",
+      "B-LOCATION",
+      "O"
+    ],
+    "pred_tags": [
+      "O",
+      "B-LOCATION",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "B-DATE",
+      "B-DATE",
+      "I-DATE",
+      "O",
+      "B-LOCATION",
+      "O"
+    ],
+    "mismatches": [
+      {
+        "position": 1,
+        "token": "usa",
+        "true": "O",
+        "pred": "B-LOCATION"
+      }
+    ],
+    "n_errors": 1
+  },
+  {
+    "sample_index": 1061,
+    "tokens": [
+      "Planning",
+      "a",
+      "family",
+      "vacation",
+      "in",
+      "Bali",
+      "next",
+      "week,",
+      "7",
+      "days,",
+      "need",
+      "diving",
+      "diving"
+    ],
+    "true_tags": [
+      "O",
+      "B-GROUP_SIZE",
+      "I-GROUP_SIZE",
+      "O",
+      "O",
+      "B-LOCATION",
+      "B-DATE",
+      "I-DATE",
+      "B-DURATION",
+      "I-DURATION",
+      "O",
+      "B-ACTIVITY",
+      "B-ACTIVITY"
+    ],
+    "pred_tags": [
+      "O",
+      "B-GROUP_SIZE",
+      "I-GROUP_SIZE",
+      "O",
+      "O",
+      "B-LOCATION",
+      "B-DATE",
+      "I-DATE",
+      "B-DURATION",
+      "I-DURATION",
+      "O",
+      "B-ACTIVITY",
+      "I-ACTIVITY"
+    ],
+    "mismatches": [
+      {
+        "position": 12,
+        "token": "diving",
+        "true": "B-ACTIVITY",
+        "pred": "I-ACTIVITY"
+      }
+    ],
+    "n_errors": 1
+  },
+  {
+    "sample_index": 1141,
+    "tokens": [
+      "list",
+      "the",
+      "flights",
+      "from",
+      "indianapolis",
+      "to",
+      "memphis",
+      "that",
+      "leave",
+      "before",
+      "noon"
+    ],
+    "true_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "B-LOCATION",
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ],
+    "pred_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "B-LOCATION",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "mismatches": [
+      {
+        "position": 10,
+        "token": "noon",
+        "true": "B-DATE",
+        "pred": "O"
+      }
+    ],
+    "n_errors": 1
+  },
+  {
+    "sample_index": 1606,
+    "tokens": [
+      "is",
+      "there",
+      "ground",
+      "transportation",
+      "from",
+      "the",
+      "memphis",
+      "airport",
+      "into",
+      "town",
+      "when",
+      "if",
+      "i",
+      "arrive",
+      "at",
+      "842",
+      "in",
+      "the",
+      "morning"
+    ],
+    "true_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "pred_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ],
+    "mismatches": [
+      {
+        "position": 18,
+        "token": "morning",
+        "true": "O",
+        "pred": "B-DATE"
+      }
+    ],
+    "n_errors": 1
+  },
+  {
+    "sample_index": 1680,
+    "tokens": [
+      "Give",
+      "me",
+      "a",
+      "reailstic",
+      "itinerary",
+      "for",
+      "Jaipur",
+      "on",
+      "500",
+      "USD",
+      "for",
+      "4",
+      "weeks"
+    ],
+    "true_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "B-BUDGET",
+      "I-BUDGET",
+      "O",
+      "B-DURATION",
+      "I-DURATION"
+    ],
+    "pred_tags": [
+      "O",
+      "O",
+      "O",
+      "B-TRAVEL_TYPE",
+      "O",
+      "O",
+      "B-LOCATION",
+      "O",
+      "B-BUDGET",
+      "I-BUDGET",
+      "O",
+      "B-DURATION",
+      "I-DURATION"
+    ],
+    "mismatches": [
+      {
+        "position": 3,
+        "token": "reailstic",
+        "true": "O",
+        "pred": "B-TRAVEL_TYPE"
+      }
+    ],
+    "n_errors": 1
+  }
+]

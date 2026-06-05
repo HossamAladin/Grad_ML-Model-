@@ -1,0 +1,17 @@
+{
+  "0": "O",
+  "1": "B-LOCATION",
+  "2": "I-LOCATION",
+  "3": "B-DATE",
+  "4": "I-DATE",
+  "5": "B-DURATION",
+  "6": "I-DURATION",
+  "7": "B-BUDGET",
+  "8": "I-BUDGET",
+  "9": "B-GROUP_SIZE",
+  "10": "I-GROUP_SIZE",
+  "11": "B-TRAVEL_TYPE",
+  "12": "I-TRAVEL_TYPE",
+  "13": "B-ACTIVITY",
+  "14": "I-ACTIVITY"
+}

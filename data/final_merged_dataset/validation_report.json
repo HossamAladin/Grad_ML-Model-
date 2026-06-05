@@ -1,0 +1,26 @@
+{
+  "validation_status": "PASS",
+  "per_split": {
+    "train": {
+      "invalid_bio_count": 0,
+      "empty_sample_count": 0,
+      "all_O_sample_count": 0,
+      "invalid_examples": []
+    },
+    "validation": {
+      "invalid_bio_count": 0,
+      "empty_sample_count": 0,
+      "all_O_sample_count": 0,
+      "invalid_examples": []
+    },
+    "test": {
+      "invalid_bio_count": 0,
+      "empty_sample_count": 0,
+      "all_O_sample_count": 0,
+      "invalid_examples": []
+    }
+  },
+  "total_invalid_bio": 0,
+  "total_empty_samples": 0,
+  "total_all_O_samples": 0
+}

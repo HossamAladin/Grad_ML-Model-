@@ -1,0 +1,40 @@
+{
+  "accuracy": 0.824708,
+  "weighted_f1": 0.818951,
+  "macro_f1": 0.791729,
+  "per_class": {
+    "feasible": {
+      "precision": 0.764865,
+      "recall": 0.96587,
+      "f1": 0.853695,
+      "support": 293
+    },
+    "infeasible": {
+      "precision": 0.847222,
+      "recall": 0.559633,
+      "f1": 0.674033,
+      "support": 109
+    },
+    "partial": {
+      "precision": 0.955414,
+      "recall": 0.761421,
+      "f1": 0.847458,
+      "support": 197
+    }
+  },
+  "roc_auc": {
+    "feasible": 0.907828,
+    "infeasible": 0.925875,
+    "partial": 0.920827
+  },
+  "best_iteration": 135,
+  "best_val_mlogloss": 0.449171,
+  "train_rows": 19800,
+  "val_rows": 601,
+  "test_rows": 599,
+  "label_mapping": {
+    "0": "feasible",
+    "1": "infeasible",
+    "2": "partial"
+  }
+}

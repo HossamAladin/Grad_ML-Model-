@@ -1,0 +1,27 @@
+# Compiled python modules
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Large Model Weights (HuggingFace exports)
+*.safetensors
+*.bin
+*.h5
+*.pt
+*.onnx
+
+# Specific raw datasets (excluded due to Github file limits)
+feasibility_model/data/Hotel Reservations.csv
+feasibility_model/data/hotel_bookings.csv
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

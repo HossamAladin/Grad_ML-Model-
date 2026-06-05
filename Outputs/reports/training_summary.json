@@ -1,0 +1,16 @@
+{
+  "model_name": "xlm-roberta-base",
+  "num_epochs_run": 5,
+  "best_epoch": 5,
+  "best_val_f1": 0.9965830323147514,
+  "learning_rate": 2e-05,
+  "batch_size": 32,
+  "lr_scheduler": "cosine",
+  "warmup_ratio": 0.06,
+  "fp16": true,
+  "total_train_time_s": 634,
+  "test_f1": 0.9977851605758583,
+  "test_precision": 0.9972329828444937,
+  "test_recall": 0.9983379501385041,
+  "test_accuracy": 0.9991207199751733
+}
